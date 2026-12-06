@@ -1,0 +1,15 @@
+What is Lemmatization ?
+
+Lemmatization is a NLPTechnique that reduce the words to its root or base as per dictionary
+
+it uses Part of speech(pos)
+
+
+
+
+Examples:
+
+Reading--->read
+studies--->study
+removing--->remove
+reduce--->reduce
